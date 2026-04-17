@@ -1,0 +1,10 @@
+.venv/
+
+# Ignora a pasta com os .mat originais
+Dados_Sonar/
+
+# Ignora tudo dentro da pasta DATASET (onde ficará o arquivo gerado)
+DATASET/*
+
+# MAS permite que a pasta DATASET em si suba (vazia) para manter a estrutura
+!DATASET/.gitkeep
